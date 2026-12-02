@@ -1,0 +1,517 @@
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: MyCustomFont;
+    src: url(../geist-pixel-latin-squares-normal.woff2);
+ }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: MyCustomFont;
+    background-color: #fff0a5;
+}
+
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+
+.navbar{
+    height: 85px;
+
+    display: flex;
+    justify-content: space-evenly; /* Pushes logo to left, links to right */
+    align-items: center; /* Centers items vertically */
+    background-color: #221f00;
+    padding: 15px 30px;
+}
+
+/* Style the brand logo */
+.logo{
+    color: transparent;
+    background: linear-gradient(to right, #ff01ea, white, #fbff00);
+    background-clip: text;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* Style the list container */
+.nav-links{
+    list-style: none; /* Removes bullet points */
+    display: flex; /* Lines up the list items horizontally */
+    gap: 20px; /* Adds space between the links */
+}
+
+/* Style the individual links */
+.nav-links a{
+    color: rgb(0, 0, 0);
+    text-decoration: none; /* Removes the default underline */
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+
+
+
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+main {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px;
+}
+
+.main-one{
+    background-image: url(../IMAGES/mainpageBackground.gif);
+    background-size: cover;
+    justify-content: flex-start;
+
+    flex-direction: column;
+}
+
+.main-two{
+    background-color: rgb(28, 29, 26);
+}
+
+.main-three{
+    background-color: #fff0a5;
+}
+
+.main-four{
+    background-image: url(../IMAGES/FadeYellowtoBlack.jpg);
+    background-size: cover;
+    justify-content: flex-start;
+}
+
+.main-five{
+    background-color: #000000;
+}
+
+.first-section {
+    width: 100%;
+    max-width: 1480px;
+    min-height: 340px;
+    height: auto;
+
+    background-color: rgb(253, 252, 188);
+    border-radius: 12px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 20px;
+    padding: 50px;
+    align-items: center;
+
+    animation: fadeIn 1s ease-out both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.topDIV{
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    overflow-wrap: break-word;
+    padding: 20px;
+}
+
+.bottomDIV {
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.bottomDIV img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.theHEAD{
+    font-size: 150px;
+    grid-area: heading;
+    line-height: .9;
+    position: relative;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+.theDESC{
+    font-size: 30px;
+    grid-area: heading;
+    line-height: .9;
+    position: relative;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+.theDESCtwo{
+    font-size: 55px;
+    grid-area: heading;
+    line-height: .9;
+    position: relative;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+
+
+.second-section {
+    width: 100%;
+    max-width: 1480px;
+    max-height: 600px;
+    height: auto;
+
+    background-color: rgb(253, 252, 188);
+    border-radius: 12px;
+
+    opacity: 0;
+    transform: translateY(60px);
+    animation: reveal 1s ease-out both;
+    animation-timeline: view();
+    animation-range: entry 60% entry 100%;
+}
+
+@keyframes reveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.third-section {
+    width: 100%;
+    max-width: 1480px;
+    min-height: 600px;
+    height: auto;
+
+    background-color: rgb(109, 107, 0);
+    border-radius: 12px;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    opacity: 0;
+    transform: translateY(60px);
+    animation: reveal 1s ease-out both;
+    animation-timeline: view();
+    animation-range: entry 80% cover 40%;
+}
+
+@keyframes reveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.theDIVcard{
+    min-height: 300px;
+    background-color: rgb(254, 255, 176);
+    border-radius: 12px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.htmlbuttons{
+    display: inline-block;
+    width: min(100%, 350px);
+
+    padding: 15px 20px;
+    margin: 15px 0;
+
+    border: 2px solid black;
+    border-radius: 10px;
+
+    background-color: black;
+    color: white;
+
+    text-decoration: none;
+    text-align: center;
+
+    transition: 
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.htmlbuttons:hover{
+    background-color: white;
+    color: black;
+    transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+    .third-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+.first-section,
+.second-section,
+.third-section {
+    width: 100%;
+    max-width: 1480px;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.second-navbar{
+    display: inline-block;
+
+    min-width: auto;
+    height: 65px;
+    padding: 10px 15px;
+    margin: 0;
+
+    border: none;
+    background: transparent;
+
+    background-color: white;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    display: flex;
+    justify-content: space-evenly; /* Pushes logo to left, links to right */
+    align-items: center; /* Centers items vertically */
+}
+
+.nav-words{
+    list-style: none; /* Removes bullet points */
+    display: flex; /* Lines up the list items horizontally */
+    gap: 20px; /* Adds space between the links */
+}
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+
+
+
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+
+#checkbox {
+    display: none;
+}
+
+.button {
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 1s ease-in-out; /* Smooth spin effect */
+}
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 280px;
+    height: 100vh;
+    max-height: 100dvh;
+
+    background: #1a1700;
+    color: white;
+
+    transform: translateX(-100%) ;
+    transition: transform 1s ease-out;
+
+    z-index: 1000;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.sidebar-text {
+    text-decoration: none;
+}
+
+.button {
+    position: fixed;
+
+    top: 50%;
+    left: 0;
+
+    width: 55px;
+    height: 120px;
+
+    transform: translateY(-50%);
+
+    background: #221f00;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 0 8px 8px 0;
+
+    cursor: pointer;
+    font-size: 22px;
+
+    z-index: 1001;
+
+    transition: left 1s ease-out;
+}
+
+#checkbox:checked ~ #sidebar {
+    transform: translateX(0);
+}
+
+#checkbox:checked ~ .button {
+    left: 280px;
+}
+
+a{
+    display: block;
+    padding: 15px;
+    margin:10px;
+    text-decoration: none;
+
+    border: 2px solid rgb(255, 245, 155);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 205); 
+
+    color: black;
+    font-style: bold;
+}
+
+a:hover {
+    background-color: rgb(168, 255, 168);
+}
+
+.headertext{
+    text-align: center;
+    font-size: 50px;
+}
+
+.sidebarhr{
+    width: 75%;
+    margin: 20px auto;
+}
+
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+
+/* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== */
+/* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== */
+
+.account-menu {
+    position: relative;
+    margin-left: 0;
+    z-index: 1000;
+}
+
+.account-button {
+    background: rgb(255, 255, 205);
+    color: #222;
+    padding: 12px 18px;
+    border: 3px solid rgb(255, 245, 155);
+    border-radius: 8px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.account-button:hover {
+    background: rgb(168, 255, 168);
+}
+
+.arrow {
+    transition: transform 0.2s ease;
+}
+
+.account-menu.open .arrow {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+
+    min-width: 190px;
+    background: rgb(255, 255, 248);
+    border: 3px solid rgb(255, 245, 155);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0px rgb(54, 49, 0);
+}
+
+.account-menu.open .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.dropdown-menu a:hover {
+    background: rgb(168, 255, 168);
+}
+
+.dropdown-menu hr {
+    border: none;
+    border-top: 2px solid rgb(57, 63, 0);
+}
+
+.dropdown-menu .logout-button {
+    color: #000000;
+}
+
+.dropdown-menu .logout-button:hover {
+    background: #ffaaaa;
+}
+
+/* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== */
+/* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== *//* ===== . ===== . = ACCOUNT | BUTTON SA TAAS, ACCOUNT DETAILS = . ===== . ===== */

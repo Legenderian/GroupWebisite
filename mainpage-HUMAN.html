@@ -1,0 +1,210 @@
+<?php
+session_start();
+
+if (!isset($_SESSION['email'])) {
+    header("Location: ../PHP/index.php");
+    exit();
+}
+
+$accountName = $_SESSION['name'];
+?>
+
+<!DOCTYPE html>
+
+<!-- DITO YUNG MAINPAGE, DITO SILA MAPUPUNTA AFTER LOGIN -->
+<html>
+<head>
+
+    <link rel="stylesheet" href="../CSS/mainpage-HUMAN.css">
+    <meta charset="UTF-8">
+
+
+</head>
+
+<body>
+
+<!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT -->
+<!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT -->
+
+    
+
+<!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT -->
+<!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT --><!-- ACCOUNT | ACCOUNT | ACCOUNT -->
+
+<!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR -->
+<!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR -->
+
+    <input type="checkbox" id="checkbox" class="toggle-sidebar">
+
+    <label for="checkbox" class="button">
+        >
+    </label>
+
+    <aside id="sidebar">
+
+        <nav class="sidebar-text">
+            <h2 class="headertext">Menu</h2>
+
+            <ul>
+                <li><a href="Mission.html">● Mission</a></li>
+                <li><a href="Vision.html">● Vision</a></li>
+                <li><a href="CoreValues.html">● Core Values</a></li>
+                <hr class="sidebarhr">
+                <li><a href="Offices.html">● Offices</a></li>
+                <li><a href="Gallery.html">● Gallery</a></li>
+                <hr class="sidebarhr">
+                <li><a href="Strands.html">● Strands</a></li>
+                <li><a href="Teachers.html">● Teachers</a></li>
+                <li><a href="Credits.html">● Credits</a></li>
+                <hr class="sidebarhr">
+                <li><a href="EnrollmentForm.html">● Student Form</a></li>
+                <li><a href="Scheduler.html">● Scheduler</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+<!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR -->
+<!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR --><!-- SIDEBAR | SIDEBAR | SIDEBAR -->
+
+<!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR -->
+<!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR -->
+
+    <nav class="navbar">
+        <div class="logo">CCSJDM</div>  
+
+        <ul class="nav-links">
+            <li><a href="mainpage-HUMAN.html">Home</a></li>
+            <li><a href="#about">Members</a></li>
+            <li><a href="#services">Ambag</a></li>
+            <li><a href="#contact">Teachers</a></li>
+            <li><a href="#contact">Strands</a></li>
+        </ul>
+
+        <div class="account-menu">
+            <button class="account-button" id="accountButton">
+                <span class="account-name">
+                    <?= htmlspecialchars($accountName) ?>
+                </span>
+                <span class="arrow">V</span>
+            </button>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+                
+                <a href="../PHP/logout.php" class="logout-button">
+                    Log Out
+                </a>
+            </div>
+        </div>
+    </nav>
+
+<!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR -->
+<!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR --><!-- NAVIGATION BAR | NAVIGATION BAR | NAVIGATION BAR -->
+
+<!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE -->
+<!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE -->
+
+    <main class="main-one">
+        <section class="first-section">
+            <div class="topDIV">
+                <h1 class="theHEAD">Group 4 Website</h1>
+                <p class="theDESC">Description ng website or something basta mahaba</p>
+            </div>
+
+            <div class="bottomDIV">
+                <img src="../IMAGES/web.png">
+            </div>
+        </section>
+    </main>
+
+    <main class="main-two">
+        <section class="second-section">
+            <div class="topDIV">
+                <h1 class="theHEAD"><span style="color: rgb(73, 0, 70);">C</span><span style="color: rgb(65, 0, 11);">i</span><span style="color: rgb(88, 58, 0);">t</span><span style="color: rgb(32, 0, 31);">y</span> <span style="color: rgb(46, 41, 0);">C</span><span style="color: rgb(0, 37, 44);">o</span><span style="color: rgb(29, 0, 26);">l</span><span style="color: rgb(36, 0, 34);">l</span><span style="color: rgb(3, 36, 0);">e</span><span style="color: rgb(46, 22, 0);">g</span><span style="color: rgb(26, 0, 4);">e</span>
+                </h1>
+                <p class="theDESCtwo">City College of San Jose Del Monte is an institution that will facilitate access to the professional, technological, and continuing education on San Josenos, particularly the under privileged and the financially disadvantaged to uplift their quality of life</p>
+            </div>
+
+            <div class="bottomDIV">
+
+            </div>
+        </section>
+    </main>
+
+    <nav class="second-navbar">
+
+    <ul class="nav-words">
+        <li>Students Form</li>
+        <li>Mission</li>
+        <li>Scheduler</li>
+        <li>Login</li>
+    </ul>
+
+    </nav>
+
+    <main class="main-three">
+        <section class="third-section">
+            <div class="theDIVcard">
+                <h1 class="theHEADdiv">Mission</h1>
+                <p class="theDESC">a clear declaration that explains an institution's fundamental purpose, its daily actions, and why it exists</p>
+
+                <a href="Mission.html" class="htmlbuttons">● Mission ↗</a>
+            </div>
+
+            <div class="theDIVcard">
+                <h1 class="theHEADdiv">Vision</h1>
+                <p class="theDESC">Description ng student info idk or something basta mahaba</p>
+
+                <a href="Vision.html" class="htmlbuttons">● Vision ↗</a>
+            </div>
+
+            <div class="theDIVcard">
+                <h1 class="theHEADdivv">Core Values</h1>
+                <p class="theDESC">Description ng student info idk or something basta mahaba</p>
+
+                <a href="CoreValues.html" class="htmlbuttons">● Core Values ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <main class="main-four">
+        <section class="fourth-section">
+
+        </section>
+    </main>
+
+    <main class="main-five">
+        <section class="fifth-section">
+
+        </section>
+    </main>
+
+<!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE -->
+<!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE --><!-- MAIN PAGE | MAIN PAGE | MAIN PAGE -->
+
+    <script>
+        const accountMenu = document.querySelector('.account-menu');
+        const accountButton = document.getElementById('accountButton');
+
+        accountButton.addEventListener('click', function (event) {
+            event.stopPropagation();
+            accountMenu.classList.toggle('open');
+        });
+
+        // Close dropdown when clicking elsewhere
+        document.addEventListener('click', function (event) {
+            if (!accountMenu.contains(event.target)) {
+                accountMenu.classList.remove('open');
+            }
+        });
+
+        // Close dropdown using Escape
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                accountMenu.classList.remove('open');
+            }
+        });
+    </script>
+
+</body>
+</html>
