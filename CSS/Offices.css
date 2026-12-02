@@ -1,0 +1,242 @@
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: MyCustomFont;
+    src: url(../geist-pixel-latin-squares-normal.woff2);
+ }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: MyCustomFont;
+    background-color: #fff0a5;
+}
+
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+
+.navbar{
+    height: 85px;
+
+    display: flex;
+    justify-content: space-evenly; /* Pushes logo to left, links to right */
+    align-items: center; /* Centers items vertically */
+    background-color: #221f00;
+    padding: 15px 30px;
+}
+
+/* Style the brand logo */
+.logo{
+    color: transparent;
+    background: linear-gradient(to right, #ff01ea, white, #fbff00);
+    background-clip: text;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* Style the list container */
+.nav-links{
+    list-style: none; /* Removes bullet points */
+    display: flex; /* Lines up the list items horizontally */
+    gap: 20px; /* Adds space between the links */
+}
+
+/* Style the individual links */
+.nav-links a{
+    color: rgb(0, 0, 0);
+    text-decoration: none; /* Removes the default underline */
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+/* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== *//* ===== . ===== . = NAVIGATION BAR | YUNG BAR NA NASA TAAS = . ===== . ===== */
+
+
+
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+main {
+    width: 100%;
+    height: calc(100vh - 85px);
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px;
+}
+
+.Offic{
+    background-color: #fff0a5;
+    justify-content: flex-start;
+}
+
+.OfficBoc {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+
+    background-color: rgb(253, 252, 188);
+    border-radius: 12px;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    padding: 50px;
+    align-items: center;
+
+    animation: fadeIn 1s ease-out both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.box{
+    border: solid black 5px;
+
+
+    aspect-ratio: 1 / 1;
+
+    background-color: rgb(255, 253, 109);
+    border-radius: 15px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.box:hover{
+    background-color: rgb(255, 251, 16);;
+}
+
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+/* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== *//* ===== . ===== . = MAIN CONTENT | YUNG MGA SECTION NA NASA GITNA NG WEBPAGE = . ===== . ===== */
+
+
+
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+
+#checkbox {
+    display: none;
+}
+
+.button {
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out; /* Smooth spin effect */
+}
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 280px;
+    height: 100vh;
+
+    background: #1a1700;
+    color: white;
+
+    transform: translateX(-100%) ;
+    transition: transform 1s ease-out;
+
+    z-index: 1000;
+}
+.sidebar-text {
+    text-decoration: none;
+}
+
+.button {
+    position: absolute;
+
+    top: 50%;
+    right: -45px;
+
+    width: 55px;
+    height: 120px;
+
+    transform: translateY(-50%);
+
+    background: #221f00;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 0 8px 8px 0;
+
+    cursor: pointer;
+    font-size: 22px;
+}
+
+#checkbox:checked ~ #sidebar {
+    transform: translateX(0);
+}
+
+a{
+    display: block;
+    padding: 15px;
+    margin:10px;
+    text-decoration: none;
+
+    border: 2px solid rgb(255, 245, 155);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 205); 
+
+    color: black;
+    font-style: bold;
+}
+
+a:hover {
+    background-color: rgb(168, 255, 168);
+}
+
+.headertext{
+    text-align: center;
+    font-size: 50px;
+}
+
+.sidebarhr{
+    width: 75%;
+    margin: 20px auto;
+}
+
+.sidebarhr{
+    width: 75%;
+    margin: 20px auto;
+}
+
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+/* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== *//* ===== . ===== . = SIDEBAR | BUTTON SA GILID PAG CLICK, LALABAS = . ===== . ===== */
+
+
+
